@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade de Pesquisa</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<!-- Parte do título -->
+<body style="background-color: lavender;">
+    <table style="text-align: center">
+        <tr>
+            <td>
+                <img src= "titulocerto.png" >
+            </td>
+
+        </tr>
+        <tr>
+            <td>
+                <img src="./captura.png"  alt="Descrição da imagem">
+            </td>
+        </tr>
+    </table>
+            <div>
+             <p>SQL pode fazer muitas coisas diferentes: criar tabelas de banco de dados, inserir ou alterar registros, adicionar índices, recuperar informações, e assim por diante. Portanto, pode ser útil dividir SQL em várias sub-línguas; isto nos ajuda a envolver nossas cabeças em todas as diferentes operações que podem ser realizadas em um banco de dados SQL.   
+             </p>
+            </div>
+
+
+
+<!-- Parte da Katlyn -->
+<div>
+        <h1> DML </h1> 
+ <P>Linguagem de Manipulação de Dados (DML) é uma classe de instruções SQL usadas para consultar, editar, adicionar e excluir dados em nível de linha de tabelas ou visualizações de banco de dados.
+</P>
+<p>As principais instruções DML são <span style="background-color: white"> SELECT, INSERT, DELETE e UPDATE </span> . Com exceção de SELECT, todas as outras são aplicáveis apenas a dados dentro de tabelas em um banco de dados. A principal diferença entre select e todas as outras instruções DML é seu impacto nos dados em nível de linha.
+</p>
+<ol> 
+    <li>Para alterar os dados reais que residem nas tabelas, use as instruções INSERT, DELETE, e update</li> 
+    <li>Para acessar os dados no objeto de banco de dados, use SELECT instruções</li>
+</ol>
+
+        <img src="Captura de tela 2025-08-19 142508.png" alt="Captura">
+        <h1>Exemplo Prático de cada comando:</h1>
+        <h2> Select </h2> 
+        <img src="./Captura de tela 2025-08-19 152451.png">
+    <tr>
+        <p> Adicionando Condições (WHERE):
+
+            Você também pode adicionar condições ao SELECT para filtrar os dados, usando o <span style="background-color: white"> WHERE:"" </span>
+        </p>  
+    </tr>
+    <img src="Captura de tela 2025-08-19 153358.png"> 
+        <h2> Insert  </h2> 
+        <img src="Captura de tela 2025-08-19 153914.png">
+        
+        <p>
+            Se, em algum momento no futuro, Evan fizesse um saque de $200, precisaríamos atualizar seu saldo para $3000. 
+           
+            Para editar o registro da conta bancária de Evan, precisamos usar o comando  UPDATE
+        </p>
+        <h2> Update </h2> 
+        <img src="Captura de tela 2025-08-19 155804.png">
+
+        <p>
+            Finalmente, se Evan decidisse fechar sua conta em nosso banco, precisaríamos apagar sua entrada no Accounts mesa. Para conseguir isso, precisamos usar o comando DELETE:
+        </p>
+        <h2> Delete </h2> 
+        <img src="Captura de tela 2025-08-19 160158.png">
+
+<!-- Parte da NATALIA QUEEN OF THE WORLD -->
+ <h1> DDL </h1>
+ <p> A Linguagem de Definição de Dados, ou DDL, é composta pelos comandos responsáveis pela criação, edição e exclusão de tabelas SQL. Estes comandos são CREATE TABLE, ALTER TABLE, e DROP TABLE.
+ </p>
+ <ol>
+    <li>
+        CREATE TABLE= Criar uma tabela e suas colunas junto com seu tipo de dados. </li>
+    <li>ALTER TABLE= Modifique os nomes das colunas e adicione ou exclua uma coluna.</li>
+    <li>DROP TABLE= Exclua a tabela com seus dados.</li>
+ </ol>
+ <h2>Exemplos:</h2>
+ <p>Nos exemplos acima, estávamos trabalhando com a Accounts tabela, que já possuía uma estrutura e registros. Mas como criar esta mesa em primeiro lugar? Precisaríamos usar o comando CREATE TABLE:</p>
+ <img src="./nat1.png" alt= "Descrição da imagem">
+ <p>E se depois quiséssemos editar a tabela para que ela tivesse uma coluna armazenando os números de telefone dos titulares de contas? Usaríamos o comando ALTER TABLE:
+</p>
+<img src="./nat2.png" alt= "Descrição da imagem">
+<p>
+    Finalmente, se quisermos apagar o comando Accounts no conjunto, usaríamos o comando DROP TABLE:
+</p>
+<img src="./nat3.png" alt= "Descrição da imagem">
+
+
+<h1>DCL</h1>
+<p>
+    A Linguagem de Controle de Dados, ou DCL, é responsável por todos os tipos de tarefas administrativas em torno do próprio banco de dados. A mais notável é a definição de permissões para os usuários do banco de dados, que é feita principalmente através dos comandos GRANT, REVOKE, e DENY.
+</p>
+<ol>
+    <li>GRANT= Permite conceder privilégios explícitos a IDs de autorização.</li>
+    <li>REVOKE= Nega explicitamente uma ou mais permissões à entidade de segurança.</li>
+    <li>DENY= Remove as permissões GRANT ou DENY existentes.    </li>
+</ol>
+<p>GRANT é o comando SQL responsável pela concessão de permissões a um usuário do banco de dados. Se quiséssemos conceder a permissão para consultar o Accounts a um usuário chamado Mark, nós faríamos algo assim:
+</p>
+<img src="./nat4.png" alt= "Descrição da imagem">
+<p>Para negar explicitamente a permissão de consultar a tabela para um usuário do banco de dados, use o comando DENY como segue:</p>
+<img src="./nat5.png" alt= "Descrição da imagem">
+<p>Note que a negação explícita de uma permissão impede que ela seja concedida no futuro. Se simplesmente quisermos reverter um comando GRANT ou DENY, devemos usar o comando REVOKE:</p>
+<img src="./nat6.png" alt= "Descrição da imagem">
+<p>O comando acima reverte quaisquer permissões particulares GRANT e DENY atribuídas ao usuário, essencialmente redefinindo-as para seu estado padrão.</p>
+
+<a href="pagina2.html">Ir para a Página 2</a>
+</body>
+</html>

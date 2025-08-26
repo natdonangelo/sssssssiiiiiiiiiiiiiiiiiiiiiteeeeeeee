@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade de Pesquisa</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<!-- Parte do título -->
+<body style="background-color: lavender;">
+    <table style="text-align: center">
+        <tr>
+            <td>
+                <img src= "titulocerto.png" >
+            </td>
+
+        </tr>
+        <tr>
+            <td>
+                <img src="./captura.png"  alt="Descrição da imagem">
+            </td>
+        </tr>
+    </table>
+    <h1> Tipos de Dados MYSQL</h1> 
+    <H2> Númericos:</H2> 
+<ul>
+    <li> <span style="background-color: white"> INT ou INTEGER: </span> Inteiros, armazenam números sem parte decimal. </li> 
+    <li> <span style="background-color: white"> DECIMAL ou NUMERIC: </span> Números com precisão definida, para representar valores monetários, por exemplo.</li> 
+    <li> <span style="background-color: white"> FLOAT ou REAL: </span> Números de ponto flutuante, para cálculos científicos.
+    <li> <span style="background-color: white"> BIGINT </span> Inteiros maiores, para números muito grande. </li> 
+    </span> </li> 
+</ul>
+    <h2> Caracteres:</h2> 
+    <ul>
+        <li> <span style="background-color: white"> VARCHAR: </span>  Armazena strings de comprimento variável. </li> 
+        <li> <span style="background-color: white"> TEXT ou VARCHAR(MAX): </span> Armazena textos longos</li> 
+        <li> <span style="background-color: white"> NCHAR e NVARCHAR: </span>  Armazenam caracteres Unicode, para idiomas com conjuntos de caracteres diferentes</li>
+    </ul>
+    <h2> Data e Hora:</h2> 
+    <ul>
+        <li> <span style="background-color: white"> DATE: </span>  Armazena apenas a data. </li> 
+        <li> <span style="background-color: white"> TIME: </span> Armazena apenas a hora. </li> 
+        <li> <span style="background-color: white"> DATETIME ou TIMESTAMP: </span>  Armazena data e hora. </li>
+        <li> <span style="background-color: white"> SMALLDATETIME: </span>  Armazena data e hora com precisão limitada. </li> 
+        <li> <span style="background-color: white"> DATETIME2: </span>  Armazena data e hora com precisão. </li> 
+    </ul>
+    <h2> Booleanos:</h2> 
+    <ul>
+        <li> <span style="background-color: white"> BIT: </span> Armazena valores verdadeiro/falso (1/0). </li> 
+    </ul>
+    <h2> Binários:</h2> 
+    <ul>
+        <li> <span style="background-color: white"> BINARY: </span> Armazena dados binários de comprimento fixo.</li>
+        <li> <span style="background-color: white"> VARBINARY: </span> Armazena dados binários de comprimento variável.</li> 
+        <li> <span style="background-color: white"> IMAGE ou BLOB: </span>  Armazena grandes quantidades de dados binários.</li> 
+    </ul>
+
+    <h1>FUNÇÕES AGREGADAS<h1> 
+        <h2>Sintaxe</h2>
+        <p> Uma função de agregação processa um conjunto de valores contidos em uma única coluna de uma tabela e retorna um único valor como resultado. Sua sintaxe é semelhante aquela encontrada em muitas linguagens de programação. Contudo, o parâmetro informado é sempre a coluna cujos valores desejamos processar.<p>
+        <p>Vemos a seguir um exemplo da sintaxe dessa cláusula.</p>
+        <img src="Captura de tela 2025-08-19 142030.png" alt= "Descrição da imagem">
+        </p>
+        <h2>Select</h2>
+        <p>Podemos informar na listagem de colunas do comando SELECT uma ou mais funções de agregação, de acordo com a necessidade:</p>
+            <img src="Captura de tela 2025-08-19 152832.png">
+            <p>
+                <h2>Max</h2>
+        <p>A função MAX analisa um conjunto de valores e retorna o maior entre eles. No exemplo abaixo utilizamos essa função para encontrar o preço de venda mais alto:</p>
+            <img src="Captura de tela 2025-08-19 153358.png">
+        <p>Ao final da execução desse comando será retornado o valor 14.00, como mostra a Figura 1.</p>
+            <img src="Captura de tela 2025-08-19 162041.png"> 
+            <h2>Min</h2>
+        <p>MIN analisa um grupo de valores e retorna o menor entre eles. A seguir utilizamos essa função para conhecer o preço de venda mais baixo:</p>
+        <img src="min.png">
+        <p>Como retorno para esse comando, obteremos o valor 1.00 conforme mostra a Figura 2.</p>
+        <img src="max.png">
+            <h2>Sum</h2>
+        <p>A função SUM realiza a soma dos valores em uma única coluna e retorna esse resultado. Para somar todos os preços de venda dos produtos de uma categoria, podemos utilizar essa função informando a coluna PrecoVenda, como exemplificado a seguir:</p>
+       <img src="sum.png">
+       <p>Ao final da execução desse comando, teremos o valor 6.65, como mostra a Figura 3.</p>
+           <h2>AVG</h2>
+           <p>Com a função AVG podemos calcular a média aritmética dos valores em uma única coluna. Usamos essa função no exemplo a seguir, tomando como parâmetro a coluna PrecoVenda da tabela produtos.</p>
+        <img src="avg.png">
+        <p>Ao final da execução desse comando teremos o valor aproximado 5.41, com mostra a Figura 4.</p>
+        <img src="avgg.png">
+          <h2>Count</h2>
+        <p>A função COUNT retorna o total de linhas selecionadas. Ela pode receber por parâmetro o nome da coluna ou um asterisco. Por padrão, quando informado o nome de uma coluna, valores do tipo null são ignorados, mas quando informado * todas as linhas serão contabilizadas.
+            Para sabermos o total de produtos em uma categoria, podemos escrever uma consulta como esta:</p>
+            <img src="count.png">
+            <h2>Group By</h2>
+            <p>Ao utilizar a cláusula GROUP BY dividimos os registros que serão agregados em grupos de valores. Essa mudança faz com que tenhamos mais de uma linha como resultado, pois o processamento será realizado uma vez sobre cada um desses grupos.
+                Para sabermos o produto com maior valor de venda de cada categoria, podemos escrever uma consulta como esta:</p>
+            <img src="">
+            <p>Considerando a tabela de produtos, quando essa consulta for executada os dados serão divididos em dois grupos, um para cada categoria, como podemos observar nas Figuras 5 e 6.</p>
+            <img src="group by.png">
+        <p>
+            <img src="group by 2.png">
+            <img src="group by 3.png">
+        </p>
+            <p>Logo após, a função MAX será aplicada uma vez para cada um desses grupos, fazendo com que tenhamos como resultado os seguintes valores apresentados na Figura 7 </p>
+            <img src="group by 7.png">
+            <h2>Having</h2>
+            <p>Podemos usar a cláusula HAVING em conjunto com GROUP BY para filtrar os resultado que serão submetidos a agregação.
+                Vemos um exemplo desse filtro na consulta abaixo, que lista o maior preço de venda de cada categoria, incluindo apenas os produtos com preço de venda maior que 10:</p>
+        <img src="having.png">
+        <p>Ao final dessa consulta obtemos os valores apresentados na Figura 8.</p>
+        <img src="havinh 2.png">
+        <h2>Alias</h2>
+        <p>A fim de facilitar a compreensão do SQL, podemos utilizar a palavra-chave as para criar um apelido para uma coluna. Uma vez que as funções de agregação são retornadas como tal, também podemos fazer uso desse recurso como exemplificado a seguir:</p>
+        <img src="alias.png">
+        <p>Ao final da execução desse código teremos a coluna maximo_preco_venda contendo o maior preço de venda, como mostra a Figura 9</p>
+        <img src="alias 2.png">
+<p></p>
+        <a href="index.html">Voltar para a Página 1</a>
+    </div>
+
+</body>
+</html>
